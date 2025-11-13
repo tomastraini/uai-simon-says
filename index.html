@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simon Says - Juego Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1 class="titulo-principal">Simon Says</h1>
+    <p class="texto-secundario">Trabajo Final Integrador - Introducción a la Programación Web</p>
+    <nav class="navegacion">
+      <a href="index.html" class="link-nav">Juego</a>
+      <a href="contacto.html" class="link-nav">Contacto</a>
+      <a href="https://github.com/tu-usuario/simon-says-web" class="link-nav" target="_blank">Repositorio en Github</a>
+    </nav>
+  </header>
+  <main class="principal">
+    <section class="seccion-juego">
+      <div class="panel-izquierdo">
+        <form id="formulario-jugador" class="formulario-jugador">
+          <label for="campo-nombre-jugador" class="etiqueta">Nombre del jugador</label>
+          <input id="campo-nombre-jugador" name="nombre-jugador" type="text" class="campo-texto" placeholder="Mínimo 3 letras">
+          <p id="error-nombre-jugador" class="mensaje-error-formulario"></p>
+          <button type="submit" id="boton-iniciar" class="boton boton-principal">Iniciar partida</button>
+        </form>
+        <div class="panel-informacion">
+          <p class="texto-info"><span>Jugador:</span> <span id="texto-jugador">-</span></p>
+          <p class="texto-info"><span>Nivel:</span> <span id="texto-nivel">0</span></p>
+          <p class="texto-info"><span>Puntaje:</span> <span id="texto-puntaje">0</span></p>
+          <p class="texto-info"><span>Tiempo:</span> <span id="texto-tiempo">00:00</span></p>
+        </div>
+        <p id="texto-estado" class="texto-estado">Ingresá tu nombre y presioná "Iniciar partida" para comenzar.</p>
+        <div class="contenedor-botones-extra">
+          <button id="boton-ver-ranking" class="boton boton-secundario">Ver ranking</button>
+        </div>
+      </div>
+      <div class="panel-derecho">
+        <div class="contenedor-tablero">
+          <button id="boton-verde" class="boton-color boton-verde" data-indice="0"></button>
+          <button id="boton-rojo" class="boton-color boton-rojo" data-indice="1"></button>
+          <button id="boton-amarillo" class="boton-color boton-amarillo" data-indice="2"></button>
+          <button id="boton-azul" class="boton-color boton-azul" data-indice="3"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="modal-derrota" class="modal oculto">
+    <div class="modal-contenido">
+      <h2 class="modal-titulo">¡Fin de la partida!</h2>
+      <p class="modal-texto">Secuencia incorrecta. Perdiste la partida.</p>
+      <p class="modal-texto">Jugador: <span id="modal-texto-jugador"></span></p>
+      <p class="modal-texto">Nivel alcanzado: <span id="modal-texto-nivel"></span></p>
+      <p class="modal-texto">Puntaje final: <span id="modal-texto-puntaje"></span></p>
+      <button id="boton-reiniciar" class="boton boton-principal">Jugar de nuevo</button>
+    </div>
+  </div>
+  <div id="modal-ranking" class="modal oculto">
+    <div class="modal-contenido modal-ranking-contenido">
+      <div class="modal-encabezado-ranking">
+        <h2 class="modal-titulo">Ranking de partidas</h2>
+        <button id="boton-cerrar-ranking" class="boton boton-secundario boton-cerrar-ranking">Cerrar</button>
+      </div>
+      <div class="contenedor-controles-ranking">
+        <label for="select-orden-ranking" class="etiqueta">Ordenar por:</label>
+        <select id="select-orden-ranking" class="campo-select">
+          <option value="puntaje">Puntaje</option>
+          <option value="fecha">Fecha</option>
+        </select>
+      </div>
+      <ul id="lista-ranking" class="lista-ranking"></ul>
+      <p id="texto-ranking-vacio" class="texto-estado texto-ranking-vacio">Todavía no hay partidas registradas.</p>
+    </div>
+  </div>
+  <footer class="pie-pagina">
+    <p class="texto-pie">Simon Says - LGTI 2025 - Publicado en Github Pages</p>
+  </footer>
+  <script src="./js/juego.js"></script>
+</body>
+</html>

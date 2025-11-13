@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - Simon Says</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1 class="titulo-principal">Contacto</h1>
+    <p class="texto-secundario">Formulario de contacto del juego Simon Says</p>
+    <nav class="navegacion">
+      <a href="index.html" class="link-nav">Juego</a>
+      <a href="contacto.html" class="link-nav">Contacto</a>
+      <a href="https://github.com/tu-usuario/simon-says-web" class="link-nav" target="_blank">Repositorio en Github</a>
+    </nav>
+  </header>
+  <main class="principal principal-contacto">
+    <section class="seccion-contacto">
+      <form id="formulario-contacto" class="formulario-contacto">
+        <div class="fila-formulario">
+          <label for="contacto-nombre" class="etiqueta">Nombre</label>
+          <input id="contacto-nombre" name="nombre" type="text" class="campo-texto" placeholder="Tu nombre">
+          <p id="error-contacto-nombre" class="mensaje-error-formulario"></p>
+        </div>
+        <div class="fila-formulario">
+          <label for="contacto-mail" class="etiqueta">Correo electrónico</label>
+          <input id="contacto-mail" name="mail" type="email" class="campo-texto" placeholder="tucorreo@example.com">
+          <p id="error-contacto-mail" class="mensaje-error-formulario"></p>
+        </div>
+        <div class="fila-formulario fila-formulario-textarea">
+          <label for="contacto-mensaje" class="etiqueta">Mensaje</label>
+          <textarea id="contacto-mensaje" name="mensaje" class="campo-textarea" rows="5" placeholder="Escribí tu mensaje (mínimo 6 caracteres)"></textarea>
+          <p id="error-contacto-mensaje" class="mensaje-error-formulario"></p>
+        </div>
+        <button type="submit" class="boton boton-principal">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+  <footer class="pie-pagina">
+    <p class="texto-pie">Simon Says - Formulario de contacto</p>
+  </footer>
+  <script src="js/contacto.js"></script>
+</body>
+</html>
