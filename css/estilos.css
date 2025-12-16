@@ -177,24 +177,25 @@ img {
   width: 320px;
 }
 .contenedor-tablero {
-  background-color: #020617;
-  border-radius: 50%;
-  box-shadow: 0 10px 24px #000000cc;
-  display: flex;
-  flex-wrap: wrap;
+  background-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 14px;
   height: 260px;
-  justify-content: center;
-  padding: 16px;
+  padding: 0;
   width: 260px;
 }
 .boton-color {
   border-radius: 20px;
   border-style: none;
-  flex-basis: 50%;
-  height: 100px;
-  margin: 4px;
+  height: 100%;
+  margin: 0;
   opacity: 0.9;
   outline: none;
+  width: 100%;
 }
 .boton-verde {
   background-color: #22c55e;
@@ -364,8 +365,6 @@ img {
   .contenedor-tablero {
     height: 220px;
     width: 220px;
-  }
-  .boton-color {
-    height: 80px;
+    gap: 12px;
   }
 }
